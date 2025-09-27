@@ -28,9 +28,6 @@ export default function Navigation() {
         <Link href="/about" className="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">
           About
         </Link>
-        <Link href="/books" className="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">
-          Book Recommendations
-        </Link>
         <Link href="/projects" className="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">
           Projects
         </Link>
@@ -64,9 +61,6 @@ export default function Navigation() {
           <div className="flex flex-col space-y-4">
             <Link href="/about" className="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" onClick={() => setIsMenuOpen(false)}>
               About
-            </Link>
-            <Link href="/books" className="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" onClick={() => setIsMenuOpen(false)}>
-              Book Recommendations
             </Link>
             <Link href="/projects" className="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" onClick={() => setIsMenuOpen(false)}>
               Projects

@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Impact Tracker",
+    "type": "software",
+    "pitch": "AI-powered app that helps small businesses and freelancers identify which daily activities create the most impact. Users log their efforts in plain language and get actionable insights.",
+    "status": "active",
+    "stack": ["Next.js", "TailwindCSS", "Supabase", "Vercel", "OpenAI API"],
+    "story": "Built to make business insights accessible to smaller players without enterprise-level complexity. Learned the importance of storytelling and how AI can extract patterns from natural language to provide actionable recommendations. Currently in beta with real users.",
+    "links": {
+      "live": "https://impact-tracker-xi.vercel.app"
+    },
+    "lastUpdated": "2025-09-27"
+  },
+  {
+    "title": "Home Kombucha Brewing",
+    "type": "experiment",
+    "pitch": "Experimenting with home fermentation, flavor combinations, and brewing techniques for kombucha.",
+    "status": "active",
+    "story": "Started as a curiosity about fermentation, this project has taught me patience, consistency, and how small variations can lead to significantly different outcomes. The process of maintaining a SCOBY and experimenting with flavors connects me to traditional food practices.",
+    "links": {},
+    "lastUpdated": "2025-09-27"
+  },
+  {
+    "title": "Auction System",
+    "type": "software",
+    "pitch": "A complete auction platform built for academic purposes with real-time bidding functionality.",
+    "status": "completed",
+    "stack": ["Java", "Spring Boot", "MySQL", "HTML", "CSS"],
+    "story": "Academic project that challenged me to build a full-stack application with complex business logic. Learned about database design, user authentication, and real-time updates.",
+    "links": {},
+    "lastUpdated": "2024-12-19"
+  },
+  {
+    "title": "Date Kalender Project",
+    "type": "software",
+    "pitch": "A utility for planning and tracking date events throughout the year.",
+    "status": "completed",
+    "stack": ["JavaScript", "HTML", "CSS"],
+    "story": "Personal tool that grew from a need to better organize and visualize dates and events. Simple but effective solution that I actually use regularly.",
+    "links": {
+      "live": "/datekalender"
+    },
+    "lastUpdated": "2025-09-27"
+  },
+  {
+    "title": "Meal Planner",
+    "type": "software",
+    "pitch": "Simple meal planning application to organize weekly meals and shopping lists.",
+    "status": "paused",
+    "stack": ["React", "Next.js", "CSS"],
+    "story": "Started to solve my own meal planning challenges. Still in development but shows promise for reducing food waste and improving meal variety.",
+    "links": {},
+    "lastUpdated": "2025-09-27"
+  },
+  {
+    "title": "Can't Hurt Me - David Goggins",
+    "type": "life-project",
+    "pitch": "Deep dive into David Goggins' philosophy on mental toughness and self-discipline.",
+    "status": "completed",
+    "story": "This book helped me reframe how I see adversity and personal challenges. The concept of the 'cookie jar' and accountability mirror became practical tools in my life.",
+    "links": {},
+    "lastUpdated": "2025-09-27"
+  },
+  {
+    "title": "Meditations - Marcus Aurelius",
+    "type": "life-project",
+    "pitch": "Exploring Stoic philosophy through the personal reflections of a Roman emperor.",
+    "status": "completed",
+    "story": "Ancient wisdom that remains surprisingly relevant. The practice of morning reflection and focus on what you can control has influenced my daily routine.",
+    "links": {},
+    "lastUpdated": "2025-09-27"
+  },
+  {
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "type": "life-project",
+    "pitch": "Douglas Adams' comedic take on life, the universe, and everything.",
+    "status": "completed",
+    "story": "Sometimes you need humor to process the absurdity of existence. This book reminds me not to take everything too seriously while still finding meaning.",
+    "links": {},
+    "lastUpdated": "2025-09-27"
+  }
+]
