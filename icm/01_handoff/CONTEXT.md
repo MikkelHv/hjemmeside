@@ -12,6 +12,10 @@ At a natural boundary record the user outcome, current branch and revision, veri
 
 A concise dated handoff in the appropriate issue or PR, or in a private work record when it contains private information. No handoff resets an account quota or starts work by itself.
 
+## Example
+
+The [context rollout example](examples/context-rollout.md) demonstrates a dated handoff. It is historical; inspect the linked PR for the current state.
+
 ## Check
 
 A fresh reader must be able to find the goal, user constraints, current source, exact revision, evidence and next step without the prior chat. Check local links and explicitly identify stale or unavailable information before acting. Run only the checks relevant to the change; application builds and deployments require their normal authorization and environment.
